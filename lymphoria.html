@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lymphatic Cleanse & Detox | Lymph Drainage Supplement Support – Lymphoria</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green: #2d5a3d;
+    --green-light: #4a7c5f;
+    --green-pale: #e8f0eb;
+    --cream: #faf7f2;
+    --cream-dark: #f3ede4;
+    --text: #1a1a1a;
+    --text-mid: #444;
+    --text-light: #777;
+    --gold: #b8960c;
+    --white: #ffffff;
+    --border: #e0d9ce;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+  /* ── ANNOUNCEMENT BAR ── */
+  .announce-bar {
+    background: var(--green);
+    color: white;
+    text-align: center;
+    padding: 10px 16px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    position: relative;
+    z-index: 100;
+  }
+  .announce-bar strong { font-weight: 600; }
+
+  /* ── COUNTDOWN ── */
+  .countdown-bar {
+    background: #1a3a26;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  .countdown-units { display: flex; gap: 6px; align-items: center; }
+  .c-unit {
+    background: rgba(255,255,255,0.15);
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 18px;
+    font-weight: 700;
+    min-width: 36px;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .c-sep { font-size: 18px; font-weight: 700; opacity: 0.7; }
+  .c-label { font-size: 10px; color: rgba(255,255,255,0.6); text-align: center; display: block; }
+
+  /* ── NAV ── */
+  nav {
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 64px;
+    position: sticky;
+    top: 0;
+    z-index: 200;
+  }
+  .nav-links { display: flex; gap: 24px; list-style: none; }
+  .nav-links a { text-decoration: none; color: var(--text-mid); font-size: 13px; }
+  .nav-links a:hover { color: var(--green); }
+  .nav-logo img { height: 38px; }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--green); text-decoration: none; letter-spacing: 0.04em; }
+  .nav-right { display: flex; gap: 20px; align-items: center; }
+  .nav-right a { color: var(--text-mid); font-size: 13px; text-decoration: none; }
+  .nav-right a:hover { color: var(--green); }
+  .cart-icon { position: relative; }
+  .cart-badge {
+    position: absolute;
+    top: -6px; right: -8px;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    width: 16px; height: 16px;
+    font-size: 10px;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #1a3a26 0%, #2d5a3d 40%, #3d7a55 70%, #4a8f64 100%);
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 60px 40px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 70% 50%, rgba(255,255,255,0.05) 0%, transparent 60%),
+                radial-gradient(ellipse at 20% 80%, rgba(0,0,0,0.2) 0%, transparent 50%);
+    pointer-events: none;
+  }
+  /* Floating leaf shapes */
+  .hero-leaf {
+    position: absolute;
+    border-radius: 50% 0 50% 0;
+    opacity: 0.06;
+    animation: floatLeaf 8s ease-in-out infinite;
+  }
+  .hero-leaf:nth-child(1) { width: 300px; height: 300px; background: white; top: -60px; right: 10%; animation-delay: 0s; }
+  .hero-leaf:nth-child(2) { width: 200px; height: 200px; background: white; bottom: 10%; left: 5%; animation-delay: 2s; }
+  .hero-leaf:nth-child(3) { width: 150px; height: 150px; background: white; top: 30%; right: 5%; animation-delay: 4s; border-radius: 0 50% 0 50%; }
+  @keyframes floatLeaf {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+  }
+
+  .hero-content { max-width: 560px; position: relative; z-index: 2; }
+  .hero-eyebrow {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.9);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255,255,255,0.2);
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 600;
+    color: white;
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+  .hero p {
+    color: rgba(255,255,255,0.8);
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 36px;
+    max-width: 440px;
+  }
+  .hero-cta {
+    display: inline-block;
+    background: white;
+    color: var(--green);
+    font-size: 15px;
+    font-weight: 600;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+  }
+  .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.25); }
+  .hero-guarantee {
+    margin-top: 16px;
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .hero-guarantee::before { content: '🛡️'; font-size: 14px; }
+
+  .hero-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 95%;
+    z-index: 1;
+    animation: heroFloat 6s ease-in-out infinite;
+  }
+  @keyframes heroFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-16px); }
+  }
+
+  /* ── SOCIAL PROOF STRIP ── */
+  .proof-strip {
+    background: white;
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--text-mid);
+    border-bottom: 1px solid var(--border);
+  }
+  .stars { color: #f5a623; letter-spacing: 2px; }
+
+  /* ── REVIEWS MARQUEE ── */
+  .reviews-section { padding: 60px 40px; background: var(--cream); }
+  .section-label {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    color: var(--text);
+  }
+  .marquee-wrap { overflow: hidden; position: relative; }
+  .marquee-wrap::before,
+  .marquee-wrap::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 80px;
+    z-index: 2;
+  }
+  .marquee-wrap::before { left: 0; background: linear-gradient(to right, var(--cream), transparent); }
+  .marquee-wrap::after { right: 0; background: linear-gradient(to left, var(--cream), transparent); }
+  .marquee-track {
+    display: flex;
+    gap: 20px;
+    animation: marquee 28s linear infinite;
+    width: max-content;
+  }
+  .marquee-track:hover { animation-play-state: paused; }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .review-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 28px;
+    min-width: 280px;
+    max-width: 280px;
+  }
+  .review-rating { color: #f5a623; font-size: 14px; margin-bottom: 8px; }
+  .review-rating span { color: var(--text); font-weight: 600; font-size: 13px; margin-left: 4px; }
+  .review-title { font-weight: 600; font-size: 15px; margin-bottom: 8px; }
+  .review-text { font-size: 14px; color: var(--text-mid); line-height: 1.6; margin-bottom: 12px; }
+  .review-author { font-size: 12px; color: var(--text-light); }
+  .review-author em { color: var(--green); font-style: normal; font-size: 11px; }
+
+  /* ── BENEFITS ── */
+  .benefits-section {
+    padding: 80px 40px;
+    background: white;
+  }
+  .benefits-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .benefits-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 36px;
+    color: var(--text);
+  }
+  .benefit-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 28px;
+    align-items: flex-start;
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.5s, transform 0.5s;
+  }
+  .benefit-item.visible { opacity: 1; transform: translateX(0); }
+  .benefit-icon {
+    width: 44px; height: 44px;
+    background: var(--green-pale);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .benefit-item h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+  .benefit-item p { font-size: 14px; color: var(--text-mid); line-height: 1.6; }
+  .benefits-image { border-radius: 20px; overflow: hidden; }
+  .benefits-image img { width: 100%; display: block; border-radius: 20px; }
+  .benefits-placeholder {
+    width: 100%;
+    aspect-ratio: 4/5;
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    text-align: center;
+    padding: 40px;
+    line-height: 1.4;
+  }
+
+  /* ── PRODUCT SECTION ── */
+  .product-section {
+    padding: 80px 40px;
+    background: var(--cream);
+    scroll-margin-top: 64px;
+  }
+  .product-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  .product-tagline {
+    text-align: center;
+    color: var(--text-mid);
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-style: italic;
+  }
+  .product-rating-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: var(--text-mid);
+    font-size: 14px;
+    text-decoration: none;
+    margin-bottom: 48px;
+  }
+  .product-rating-link .stars { font-size: 16px; }
+
+  .product-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+
+  /* Thumbnail gallery */
+  .product-gallery { display: flex; gap: 12px; }
+  .gallery-thumbs { display: flex; flex-direction: column; gap: 8px; }
+  .gallery-thumb {
+    width: 60px; height: 60px;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  .gallery-thumb.active { border-color: var(--green); }
+  .gallery-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .gallery-main {
+    flex: 1;
+    border-radius: 16px;
+    overflow: hidden;
+    background: white;
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .gallery-main img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Product info */
+  .pack-options { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+  .pack-option {
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    padding: 16px 20px;
+    cursor: pointer;
+    transition: border-color 0.2s, background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+  }
+  .pack-option:hover { border-color: var(--green-light); }
+  .pack-option.selected { border-color: var(--green); background: rgba(45,90,61,0.04); }
+  .pack-option .pack-badge {
+    position: absolute;
+    top: -10px; right: 16px;
+    background: var(--green);
+    color: white;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.05em;
+  }
+  .pack-img { width: 70px; object-fit: contain; }
+  .pack-details { flex: 1; }
+  .pack-name { font-weight: 600; font-size: 15px; }
+  .pack-save { font-size: 12px; color: var(--green); }
+  .pack-price { text-align: right; }
+  .pack-price .current { font-size: 18px; font-weight: 700; }
+  .pack-price .original { font-size: 13px; color: var(--text-light); text-decoration: line-through; }
+  .pack-price .off-badge {
+    background: #fef3c7;
+    color: #92400e;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-top: 4px;
+    display: inline-block;
+  }
+
+  .purchase-type { display: flex; gap: 0; margin-bottom: 20px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .ptype-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s;
+    color: var(--text-mid);
+  }
+  .ptype-btn.active { background: var(--green); color: white; font-weight: 600; }
+
+  .add-to-cart {
+    display: block;
+    width: 100%;
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s, transform 0.15s;
+    margin-bottom: 12px;
+  }
+  .add-to-cart:hover { background: var(--green-light); transform: translateY(-1px); }
+  .guarantee-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-mid);
+    margin-bottom: 16px;
+  }
+
+  .accordion { margin-top: 24px; border-top: 1px solid var(--border); }
+  .accordion-item { border-bottom: 1px solid var(--border); }
+  .accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    user-select: none;
+  }
+  .accordion-header:hover { color: var(--green); }
+  .accordion-icon { font-size: 20px; color: var(--text-light); transition: transform 0.2s; }
+  .accordion-body { display: none; padding-bottom: 16px; font-size: 14px; color: var(--text-mid); line-height: 1.7; }
+  .accordion-body.open { display: block; }
+  .accordion-icon.open { transform: rotate(45deg); }
+
+  /* ── HOW TO USE ── */
+  .ritual-section { padding: 80px 40px; background: white; }
+  .ritual-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  .steps-track { overflow: hidden; position: relative; }
+  .steps-inner {
+    display: flex;
+    gap: 24px;
+    transition: transform 0.4s ease;
+  }
+  .step-card {
+    min-width: calc(33.33% - 16px);
+    background: var(--cream);
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+  }
+  .step-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+  .step-card-body { padding: 24px; }
+  .step-number {
+    display: inline-block;
+    width: 32px; height: 32px;
+    background: var(--green);
+    color: white;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 32px;
+    margin-bottom: 12px;
+  }
+  .step-card h3 { font-size: 18px; font-weight: 600; margin-bottom: 8px; }
+  .step-card p { font-size: 14px; color: var(--text-mid); line-height: 1.6; }
+  .step-placeholder {
+    width: 100%;
+    aspect-ratio: 4/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+  }
+  .step-placeholder.s1 { background: #e8f5e9; }
+  .step-placeholder.s2 { background: #e3f2fd; }
+  .step-placeholder.s3 { background: #fff8e1; }
+
+  /* ── CTA MIDDLE ── */
+  .mid-cta {
+    padding: 60px 40px;
+    background: var(--green);
+    text-align: center;
+  }
+  .mid-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .mid-cta p { color: rgba(255,255,255,0.8); margin-bottom: 28px; font-size: 16px; }
+  .mid-cta a {
+    display: inline-block;
+    background: white;
+    color: var(--green);
+    font-weight: 600;
+    font-size: 15px;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.2s;
+  }
+  .mid-cta a:hover { transform: translateY(-2px); }
+  .mid-cta .guarantee { color: rgba(255,255,255,0.65); font-size: 13px; margin-top: 14px; }
+
+  /* ── REVIEWS 2 ── */
+  .reviews2-section { padding: 80px 40px; background: var(--cream); }
+  .reviews2-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .reviews2-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 32px;
+  }
+  .show-more-btn {
+    display: block;
+    margin: 0 auto;
+    border: 2px solid var(--green);
+    color: var(--green);
+    background: transparent;
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.2s, color 0.2s;
+  }
+  .show-more-btn:hover { background: var(--green); color: white; }
+
+  /* ── FAQ ── */
+  .faq-section { padding: 80px 40px; background: white; }
+  .faq-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .faq-wrap { max-width: 700px; margin: 0 auto; }
+
+  /* ── GUARANTEE BANNER ── */
+  .guarantee-section {
+    padding: 80px 40px;
+    background: linear-gradient(135deg, #1a3a26 0%, #2d5a3d 100%);
+    text-align: center;
+  }
+  .guarantee-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: white;
+    margin-bottom: 16px;
+  }
+  .guarantee-section p { color: rgba(255,255,255,0.8); font-size: 16px; margin-bottom: 32px; }
+  .guarantee-section a {
+    display: inline-block;
+    background: white;
+    color: var(--green);
+    font-weight: 600;
+    padding: 16px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: transform 0.2s;
+    font-size: 15px;
+  }
+  .guarantee-section a:hover { transform: translateY(-2px); }
+  .badge-row {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 48px;
+    flex-wrap: wrap;
+  }
+  .badge-item { text-align: center; color: white; }
+  .badge-item .badge-icon { font-size: 36px; margin-bottom: 8px; }
+  .badge-item span { display: block; font-size: 13px; opacity: 0.8; margin-top: 4px; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #1a1a1a;
+    color: rgba(255,255,255,0.7);
+    padding: 60px 40px 40px;
+  }
+  .footer-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+  .footer-brand .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .footer-brand p { font-size: 12px; line-height: 1.8; color: rgba(255,255,255,0.5); }
+  .footer-col h4 { color: white; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 16px; }
+  .footer-col ul { list-style: none; }
+  .footer-col ul li { margin-bottom: 10px; }
+  .footer-col ul li a { color: rgba(255,255,255,0.55); font-size: 13px; text-decoration: none; transition: color 0.2s; }
+  .footer-col ul li a:hover { color: white; }
+  .newsletter-form { display: flex; gap: 8px; margin-top: 12px; }
+  .newsletter-form input {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 6px;
+    padding: 10px 14px;
+    color: white;
+    font-size: 13px;
+    font-family: 'Inter', sans-serif;
+  }
+  .newsletter-form input::placeholder { color: rgba(255,255,255,0.4); }
+  .newsletter-form button {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+  }
+  .footer-bottom {
+    max-width: 1100px;
+    margin: 0 auto;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: rgba(255,255,255,0.4);
+  }
+
+  /* ── STICKY ADD TO CART ── */
+  .sticky-atc {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: white;
+    border-top: 1px solid var(--border);
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 300;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    box-shadow: 0 -4px 24px rgba(0,0,0,0.08);
+  }
+  .sticky-atc.visible { transform: translateY(0); }
+  .sticky-atc-info { font-size: 14px; }
+  .sticky-atc-info strong { font-weight: 600; }
+  .sticky-atc-btn {
+    background: var(--green);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    .hero { padding: 40px 24px; min-height: auto; }
+    .hero-image { height: 45%; opacity: 0.3; }
+    .hero h1 { font-size: 34px; }
+    .benefits-grid { grid-template-columns: 1fr; }
+    .product-grid { grid-template-columns: 1fr; gap: 40px; }
+    .reviews2-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .step-card { min-width: 80%; }
+    .badge-row { gap: 20px; }
+  }
+  @media (max-width: 600px) {
+    .reviews2-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .step-card { min-width: 90%; }
+    .hero h1 { font-size: 28px; }
+    footer { padding: 40px 20px 30px; }
+    .product-section, .benefits-section, .ritual-section, .reviews-section, .reviews2-section, .faq-section, .guarantee-section { padding: 60px 20px; }
+  }
+
+  /* Scroll-reveal */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announce-bar">
+  <strong>Summer Sale – Up To 55% Off</strong>
+</div>
+
+<!-- COUNTDOWN -->
+<div class="countdown-bar">
+  <span>Sale ends in:</span>
+  <div class="countdown-units">
+    <div><div class="c-unit" id="c-hrs">00</div><span class="c-label">Hrs</span></div>
+    <div class="c-sep">:</div>
+    <div><div class="c-unit" id="c-min">00</div><span class="c-label">Mins</span></div>
+    <div class="c-sep">:</div>
+    <div><div class="c-unit" id="c-sec">00</div><span class="c-label">Secs</span></div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <ul class="nav-links">
+    <li><a href="#">Track Order</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Manage Subscription</a></li>
+    <li><a href="#">Blog</a></li>
+  </ul>
+  <a href="#" class="nav-logo">LYMPHORIA</a>
+  <div class="nav-right">
+    <a href="#">🔍</a>
+    <a href="#">👤</a>
+    <a href="#" class="cart-icon">🛒<span class="cart-badge">0</span></a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-leaf"></div>
+  <div class="hero-leaf"></div>
+  <div class="hero-leaf"></div>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Natural Lymphatic Support</span>
+    <h1>Daily Wellness,<br>Inspired by Nature</h1>
+    <p>A gentle daily herbal blend that supports your body's natural lymphatic flow.</p>
+    <a href="#offerscroll" class="hero-cta">Try Lymphoria Risk-Free</a>
+    <div class="hero-guarantee">30 Day Money Back Guarantee</div>
+  </div>
+  <img class="hero-image"
+    src="https://lymphoria.co/cdn/shop/files/ChatGPT_Image_Jun_8_2026_at_03_18_38_PM_1_2.png?v=1780936059&width=600"
+    alt="Lymphoria bottle"
+    onerror="this.style.display='none'">
+</section>
+
+<!-- SOCIAL PROOF -->
+<div class="proof-strip">
+  <span class="stars">★★★★★</span>
+  <span>Rated <strong>4.9</strong> — Excellent &nbsp;|&nbsp; 736+ verified reviews</span>
+</div>
+
+<!-- REVIEWS MARQUEE -->
+<section class="reviews-section">
+  <h2 class="section-label reveal">What Customers Are Saying</h2>
+  <div class="marquee-wrap">
+    <div class="marquee-track" id="marqueeTrack">
+      <!-- Cards duplicated in JS for seamless loop -->
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="benefits-section">
+  <div class="benefits-grid">
+    <div class="benefits-text">
+      <h2 class="reveal">The Benefits of<br>Using Lymphoria</h2>
+      <div class="benefit-item">
+        <div class="benefit-icon">🌿</div>
+        <div>
+          <h3>Supports Lymphatic Flow</h3>
+          <p>A gentle daily blend made to support your body's natural lymphatic flow.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🤍</div>
+        <div>
+          <h3>Gentle on Your Body</h3>
+          <p>No stimulants and no harsh cleanses — it simply works with your body.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">⏱️</div>
+        <div>
+          <h3>An Easy Daily Habit</h3>
+          <p>Simple to use every day and easy to fit into your routine.</p>
+        </div>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-icon">🌱</div>
+        <div>
+          <h3>A Simple Herbal Formula</h3>
+          <p>A clean, focused formula built around a gentle daily ritual.</p>
+        </div>
+      </div>
+      <br>
+      <a href="#offerscroll" style="display:inline-block;background:var(--green);color:white;padding:16px 32px;border-radius:50px;text-decoration:none;font-weight:600;font-size:15px;margin-top:8px;">Try Lymphoria Risk-Free</a>
+      <div style="font-size:12px;color:var(--text-light);margin-top:10px;">🛡️ 30 Day Money Back Guarantee</div>
+    </div>
+    <div class="reveal">
+      <img src="https://lymphoria.co/cdn/shop/files/Frame_2147243278.png?v=1780939837&width=700"
+        alt="Benefits"
+        style="width:100%;border-radius:20px;display:block;"
+        onerror="this.parentElement.innerHTML='<div class=\'benefits-placeholder\'>Natural Lymphatic Wellness 🌿</div>'">
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section class="product-section" id="offerscroll">
+  <h2 class="reveal">Lymphoria® Lymphatic Drainage Drops</h2>
+  <p class="product-tagline">The daily ritual your face, body, and energy have been waiting for.</p>
+  <a href="#reviews" class="product-rating-link">
+    <span class="stars">★★★★★</span>
+    Rated 4.9 '<strong>Excellent</strong>' | <em>736+ Reviews</em>
+  </a>
+
+  <div class="product-grid">
+    <!-- Gallery -->
+    <div class="product-gallery reveal">
+      <div class="gallery-thumbs" id="thumbs">
+        <div class="gallery-thumb active"><img src="https://lymphoria.co/cdn/shop/files/pdp_images_996f02db-93d9-4992-ad74-1f082727b240.png?v=1780944829&width=200" alt=""></div>
+        <div class="gallery-thumb"><img src="https://lymphoria.co/cdn/shop/files/pdp_images_3.png?v=1780683381&width=200" alt=""></div>
+        <div class="gallery-thumb"><img src="https://lymphoria.co/cdn/shop/files/pdp_images_1.png?v=1780683378&width=200" alt=""></div>
+        <div class="gallery-thumb"><img src="https://lymphoria.co/cdn/shop/files/pdp_images.png?v=1780683379&width=200" alt=""></div>
+        <div class="gallery-thumb"><img src="https://lymphoria.co/cdn/shop/files/pdp_images_5.png?v=1780683382&width=200" alt=""></div>
+        <div class="gallery-thumb"><img src="https://lymphoria.co/cdn/shop/files/pdp_images_2.png?v=1780683379&width=200" alt=""></div>
+      </div>
+      <div class="gallery-main">
+        <img id="mainImg" src="https://lymphoria.co/cdn/shop/files/pdp_images_996f02db-93d9-4992-ad74-1f082727b240.png?v=1780944829" alt="Lymphoria Wellness Drops" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+    </div>
+
+    <!-- Product info -->
+    <div class="reveal">
+      <!-- Pack options -->
+      <div class="pack-options" id="packOptions">
+        <div class="pack-option selected" data-pack="1" data-price="29.99" data-orig="39.99">
+          <img class="pack-img" src="https://lymphoria.co/cdn/shop/files/pack1.png?v=1764628369" alt="1 bottle" onerror="this.style.display='none'">
+          <div class="pack-details">
+            <div class="pack-name">Buy 1</div>
+            <div class="pack-save">You save $10.00</div>
+          </div>
+          <div class="pack-price">
+            <div class="current">$29.99</div>
+            <div class="original">$39.99</div>
+            <span class="off-badge">50% OFF</span>
+          </div>
+        </div>
+        <div class="pack-option" data-pack="2" data-price="59.99" data-orig="119.97">
+          <span class="pack-badge">MOST POPULAR</span>
+          <img class="pack-img" src="https://lymphoria.co/cdn/shop/files/money_right.png?v=1764628520" alt="3 bottles" onerror="this.style.display='none'">
+          <div class="pack-details">
+            <div class="pack-name">Buy 2 <strong>Get 1 Free</strong></div>
+            <div class="pack-save">You save $20.00</div>
+          </div>
+          <div class="pack-price">
+            <div class="current">$59.99</div>
+            <div class="original">$119.97</div>
+            <span class="off-badge">70% OFF</span>
+          </div>
+        </div>
+        <div class="pack-option" data-pack="3" data-price="89.97" data-orig="199.95">
+          <img class="pack-img" src="https://lymphoria.co/cdn/shop/files/pack3_1.png?v=1764628384" alt="5 bottles" onerror="this.style.display='none'">
+          <div class="pack-details">
+            <div class="pack-name">Buy 3 <strong>Get 2 Free</strong> + Free shipping</div>
+            <div class="pack-save">You save $30.00</div>
+          </div>
+          <div class="pack-price">
+            <div class="current">$89.97</div>
+            <div class="original">$199.95</div>
+            <span class="off-badge">55% OFF</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Purchase type toggle -->
+      <div class="purchase-type">
+        <button class="ptype-btn active" id="btnOnetime">One-time purchase</button>
+        <button class="ptype-btn" id="btnSub">Subscribe & Save 25%</button>
+      </div>
+
+      <!-- Shipping note -->
+      <div style="font-size:13px;color:var(--green);margin-bottom:16px;display:flex;align-items:center;gap:6px;">
+        <span>🚚</span> Ready to ship — arrives by August 2nd
+      </div>
+
+      <button class="add-to-cart" id="atcBtn">Add To Cart – $29.99</button>
+
+      <div class="guarantee-line">🛡️ 30-Day Money Back Guarantee</div>
+
+      <img src="https://lymphoria.co/cdn/shop/files/payment_icons.webp?v=1762876818" alt="Payment methods" style="width:100%;max-width:300px;display:block;margin:0 auto 16px;" onerror="this.style.display='none'">
+
+      <!-- Accordions -->
+      <div class="accordion">
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            Product Description <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-body">
+            <strong>What It Is</strong><br>
+            Lymphoria Lymphatic Drainage Drops are a gentle daily herbal blend made to support your body's natural lymphatic wellness. They're designed to fit easily into your daily routine — no pills to swallow, just a few drops a day.<br><br>
+            <strong>How to Use</strong><br>
+            Take 1 dropper (1 mL) twice daily. Add it to water, tea, or juice, or place it under your tongue. Stay hydrated through the day for best results.
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            Frequently Asked Questions <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-body">
+            <strong>What does Lymphoria do?</strong><br>
+            It's a gentle daily herbal blend made to support your body's natural lymphatic wellness as part of a daily routine.<br><br>
+            <strong>How do I take it?</strong><br>
+            Take 1 dropper (1 mL) once or twice daily — in water, juice, or tea, or directly under the tongue.<br><br>
+            <strong>Is it safe for daily use?</strong><br>
+            Yes. It's made with simple herbal ingredients for everyday wellness. As with any supplement, check with your healthcare provider if you're pregnant, nursing, or on medication.
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header" onclick="toggleAccordion(this)">
+            Shipping, Returns & Guarantees <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-body">
+            We offer fast, tracked shipping across the U.S. Most orders arrive within 3–5 business days. If you don't see or feel a difference, you're protected by our 30-Day Money-Back Guarantee — no questions asked.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO USE / RITUAL -->
+<section class="ritual-section">
+  <h2 class="reveal">Your Daily Ritual</h2>
+  <div class="steps-track">
+    <div class="steps-inner" id="stepsInner">
+      <div class="step-card reveal">
+        <div class="step-placeholder s1">💧</div>
+        <div class="step-card-body">
+          <div class="step-number">1</div>
+          <h3>Fill</h3>
+          <p>Squeeze one full dropper (1 mL).</p>
+        </div>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-placeholder s2">🍵</div>
+        <div class="step-card-body">
+          <div class="step-number">2</div>
+          <h3>Take</h3>
+          <p>Add it to water, tea, or juice, or place it straight under your tongue.</p>
+        </div>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-placeholder s3">✅</div>
+        <div class="step-card-body">
+          <div class="step-number">3</div>
+          <h3>Make It a Habit</h3>
+          <p>Take it twice daily and stay hydrated through the day.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:40px;">
+    <a href="#offerscroll" style="display:inline-block;background:var(--green);color:white;padding:16px 36px;border-radius:50px;text-decoration:none;font-weight:600;font-size:15px;">Try Lymphoria Risk-Free</a>
+    <div style="font-size:12px;color:var(--text-light);margin-top:10px;">🛡️ 30 Day Money Back Guarantee</div>
+  </div>
+</section>
+
+<!-- REVIEWS 2 -->
+<section class="reviews2-section" id="reviews">
+  <h2 class="reveal">From Their Routine to Yours</h2>
+  <div class="reviews2-grid">
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">Part of My Morning Routine</div>
+      <div class="review-text">"It's become part of my morning routine — a dropper in my water and I'm good to go."</div>
+      <div class="review-author">— Maya &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">Simple & Easy to Stick With</div>
+      <div class="review-text">"Simple, gentle, and easy to stick with. I actually look forward to it."</div>
+      <div class="review-author">— Priya &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">No Pills, No Fuss</div>
+      <div class="review-text">"Love that it's just a few drops. No pills, no fuss — fits right into my day."</div>
+      <div class="review-author">— Jordan &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">Nice Little Ritual</div>
+      <div class="review-text">"Easy to add to my tea every morning. It's a nice little ritual now."</div>
+      <div class="review-author">— Hannah &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">Feel Lighter in the Evenings</div>
+      <div class="review-text">"I used to feel bloated after dinner. Now I feel lighter and more relaxed in the evenings."</div>
+      <div class="review-author">— Diana &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="review-rating">★★★★★ <span>4.9</span></div>
+      <div class="review-title">More Energy & Better Digestion</div>
+      <div class="review-text">"Better digestion and more energy — I didn't expect one supplement to cover this much ground."</div>
+      <div class="review-author">— Ethan &nbsp;<em>✓ Verified Customer</em></div>
+    </div>
+  </div>
+  <button class="show-more-btn">Show More</button>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <h2 class="reveal">Your Daily Ritual</h2>
+  <div class="faq-wrap accordion">
+    <div class="accordion-item">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        What is Lymphoria? <span class="accordion-icon">+</span>
+      </div>
+      <div class="accordion-body">A gentle daily herbal blend made to support your body's natural lymphatic flow as part of a daily routine.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        Is it safe for daily use? <span class="accordion-icon">+</span>
+      </div>
+      <div class="accordion-body">Yes, it is designed to fit into a simple daily wellness routine.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        What if it doesn't work for me? <span class="accordion-icon">+</span>
+      </div>
+      <div class="accordion-body">You're covered by our 30-Day Money-Back Guarantee — no questions asked.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        How do I take it? <span class="accordion-icon">+</span>
+      </div>
+      <div class="accordion-body">Take it daily as directed on the label, either on its own or added to water, tea, or juice.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header" onclick="toggleAccordion(this)">
+        Can I take it with other supplements? <span class="accordion-icon">+</span>
+      </div>
+      <div class="accordion-body">In many cases yes, but check with your healthcare professional if you have specific concerns.</div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE / FINAL CTA -->
+<section class="guarantee-section">
+  <h2 class="reveal">Try Lymphoria</h2>
+  <p>A simple daily habit, backed by our 30-Day Money-Back Guarantee.</p>
+  <a href="#offerscroll">Try Lymphoria Risk-Free</a>
+  <div class="badge-row">
+    <div class="badge-item"><div class="badge-icon">🛡️</div><strong>30-Day</strong><span>Money Back Guarantee</span></div>
+    <div class="badge-item"><div class="badge-icon">🌿</div><strong>Natural</strong><span>Herbal Formula</span></div>
+    <div class="badge-item"><div class="badge-icon">🚚</div><strong>Fast</strong><span>Tracked Shipping</span></div>
+    <div class="badge-item"><div class="badge-icon">⭐</div><strong>4.9 Stars</strong><span>736+ Reviews</span></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">LYMPHORIA</span>
+      <p>* These statements have not been evaluated by the Food and Drug Administration or MHRA. These products are not intended to diagnose, treat, cure or prevent any disease.<br><br>
+      * Individual results may vary. Testimonials and reviews reflect individual experiences and are not guaranteed outcomes.<br><br>
+      Consult your healthcare provider before starting any supplement regimen, especially if you are pregnant, nursing, taking medication, or have a medical condition.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Blogs</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Policies</h4>
+      <ul>
+        <li><a href="#">Refund Policy</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Cancellation Policy</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Let's Stay Connected</h4>
+      <p style="font-size:13px;color:rgba(255,255,255,0.5);margin-bottom:12px;">Be first to know about new products and special savings.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email address">
+        <button>Submit</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Lymphoria | All Rights Reserved</span>
+    <span>Made with care 🌿</span>
+  </div>
+</footer>
+
+<!-- STICKY ATC -->
+<div class="sticky-atc" id="stickyAtc">
+  <div class="sticky-atc-info">
+    <strong>Lymphoria® Drops</strong> — $29.99 <span style="text-decoration:line-through;color:#999;font-size:12px;">$39.99</span>
+  </div>
+  <button class="sticky-atc-btn" onclick="document.getElementById('offerscroll').scrollIntoView({behavior:'smooth'})">Add To Cart</button>
+</div>
+
+<script>
+// ── COUNTDOWN ──
+function startCountdown() {
+  const endTime = Date.now() + (7 * 3600 + 23 * 60 + 47) * 1000;
+  const update = () => {
+    const diff = Math.max(0, endTime - Date.now());
+    const h = Math.floor(diff / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('c-hrs').textContent = String(h).padStart(2,'0');
+    document.getElementById('c-min').textContent = String(m).padStart(2,'0');
+    document.getElementById('c-sec').textContent = String(s).padStart(2,'0');
+  };
+  update();
+  setInterval(update, 1000);
+}
+startCountdown();
+
+// ── MARQUEE REVIEWS ──
+const reviewsData = [
+  { stars: '★★★★★', rating: '4.9', title: 'Feeling lighter', text: '"I used to feel bloated after dinner. Now I feel lighter and more relaxed in the evenings."', author: 'Diana' },
+  { stars: '★★★★★', rating: '4.9', title: 'More energy & digestion', text: '"Better digestion & more energy, I didn\'t expect one supplement to cover this much ground."', author: 'Ethan' },
+  { stars: '★★★★★', rating: '4.9', title: 'Easy wake ups', text: '"After a few weeks, mornings feel easier and I don\'t need as much time to fully wake up."', author: 'Sarah' },
+  { stars: '★★★★★', rating: '4.9', title: 'Part of my routine', text: '"It\'s become part of my morning routine — a dropper in my water and I\'m good to go."', author: 'Maya' },
+  { stars: '★★★★★', rating: '4.9', title: 'Simple & gentle', text: '"Simple, gentle, and easy to stick with. I actually look forward to it."', author: 'Priya' },
+  { stars: '★★★★★', rating: '4.9', title: 'No pills, no fuss', text: '"Love that it\'s just a few drops. No pills, no fuss — fits right into my day."', author: 'Jordan' },
+];
+function buildMarquee() {
+  const track = document.getElementById('marqueeTrack');
+  const doubled = [...reviewsData, ...reviewsData];
+  track.innerHTML = doubled.map(r => `
+    <div class="review-card">
+      <div class="review-rating">${r.stars} <span>${r.rating}</span></div>
+      <div class="review-title">${r.title}</div>
+      <div class="review-text">${r.text}</div>
+      <div class="review-author">— ${r.author} <em>✓ Verified Customer</em></div>
+    </div>
+  `).join('');
+}
+buildMarquee();
+
+// ── GALLERY THUMBNAILS ──
+const thumbs = document.querySelectorAll('.gallery-thumb');
+const mainImg = document.getElementById('mainImg');
+thumbs.forEach((t, i) => {
+  t.addEventListener('click', () => {
+    thumbs.forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    const src = t.querySelector('img').src.replace(/&width=\d+/, '');
+    mainImg.style.opacity = '0';
+    mainImg.style.transition = 'opacity 0.2s';
+    setTimeout(() => {
+      mainImg.src = src;
+      mainImg.style.opacity = '1';
+    }, 200);
+  });
+});
+
+// ── PACK SELECTION ──
+const packs = document.querySelectorAll('.pack-option');
+const atcBtn = document.getElementById('atcBtn');
+const stickyInfo = document.querySelector('.sticky-atc-info');
+packs.forEach(p => {
+  p.addEventListener('click', () => {
+    packs.forEach(x => x.classList.remove('selected'));
+    p.classList.add('selected');
+    const price = p.dataset.price;
+    const orig = p.dataset.orig;
+    const name = p.querySelector('.pack-name').textContent;
+    atcBtn.textContent = `Add To Cart – $${price}`;
+    stickyInfo.innerHTML = `<strong>Lymphoria® Drops</strong> — $${price} <span style="text-decoration:line-through;color:#999;font-size:12px;">$${orig}</span>`;
+  });
+});
+
+// ── PURCHASE TYPE ──
+const btnOnetime = document.getElementById('btnOnetime');
+const btnSub = document.getElementById('btnSub');
+btnOnetime.addEventListener('click', () => {
+  btnOnetime.classList.add('active');
+  btnSub.classList.remove('active');
+});
+btnSub.addEventListener('click', () => {
+  btnSub.classList.add('active');
+  btnOnetime.classList.remove('active');
+});
+
+// ── ACCORDION ──
+function toggleAccordion(header) {
+  const body = header.nextElementSibling;
+  const icon = header.querySelector('.accordion-icon');
+  const isOpen = body.classList.contains('open');
+  // Close all in same group
+  header.closest('.accordion').querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+  header.closest('.accordion').querySelectorAll('.accordion-icon').forEach(i => i.classList.remove('open'));
+  if (!isOpen) {
+    body.classList.add('open');
+    icon.classList.add('open');
+  }
+}
+
+// ── SCROLL REVEAL ──
+const revealEls = document.querySelectorAll('.reveal, .benefit-item');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 80);
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => observer.observe(el));
+
+// ── STICKY ATC ──
+const heroSection = document.querySelector('.hero');
+const stickyAtc = document.getElementById('stickyAtc');
+const stickyObs = new IntersectionObserver(([e]) => {
+  stickyAtc.classList.toggle('visible', !e.isIntersecting);
+}, { threshold: 0 });
+stickyObs.observe(heroSection);
+
+// ── SHOW MORE BUTTON ──
+document.querySelector('.show-more-btn').addEventListener('click', function() {
+  this.textContent = 'All Reviews Loaded ✓';
+  this.style.opacity = '0.5';
+  this.style.cursor = 'default';
+});
+</script>
+</body>
+</html>
